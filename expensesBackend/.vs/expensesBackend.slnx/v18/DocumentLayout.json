@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\Documents\\ejercicios capacitacion\\angular\\proyecto-angular\\expensesBackend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F857EE87-A4E9-D971-A83A-CBE81619A40A}|expensesBackend\\expensesBackend.csproj|c:\\users\\usuario\\documents\\ejercicios capacitacion\\angular\\proyecto-angular\\expensesbackend\\expensesbackend\\exceptions\\badrequestexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F857EE87-A4E9-D971-A83A-CBE81619A40A}|expensesBackend\\expensesBackend.csproj|solutionrelative:expensesbackend\\exceptions\\badrequestexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F857EE87-A4E9-D971-A83A-CBE81619A40A}|expensesBackend\\expensesBackend.csproj|c:\\users\\usuario\\documents\\ejercicios capacitacion\\angular\\proyecto-angular\\expensesbackend\\expensesbackend\\controllers\\expensecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F857EE87-A4E9-D971-A83A-CBE81619A40A}|expensesBackend\\expensesBackend.csproj|solutionrelative:expensesbackend\\controllers\\expensecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F857EE87-A4E9-D971-A83A-CBE81619A40A}|expensesBackend\\expensesBackend.csproj|c:\\users\\usuario\\documents\\ejercicios capacitacion\\angular\\proyecto-angular\\expensesbackend\\expensesbackend\\service\\expenseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F857EE87-A4E9-D971-A83A-CBE81619A40A}|expensesBackend\\expensesBackend.csproj|solutionrelative:expensesbackend\\service\\expenseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F857EE87-A4E9-D971-A83A-CBE81619A40A}|expensesBackend\\expensesBackend.csproj|c:\\users\\usuario\\documents\\ejercicios capacitacion\\angular\\proyecto-angular\\expensesbackend\\expensesbackend\\repository\\expenserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F857EE87-A4E9-D971-A83A-CBE81619A40A}|expensesBackend\\expensesBackend.csproj|solutionrelative:expensesbackend\\repository\\expenserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F857EE87-A4E9-D971-A83A-CBE81619A40A}|expensesBackend\\expensesBackend.csproj|c:\\users\\usuario\\documents\\ejercicios capacitacion\\angular\\proyecto-angular\\expensesbackend\\expensesbackend\\exceptions\\baseexceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F857EE87-A4E9-D971-A83A-CBE81619A40A}|expensesBackend\\expensesBackend.csproj|solutionrelative:expensesbackend\\exceptions\\baseexceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F857EE87-A4E9-D971-A83A-CBE81619A40A}|expensesBackend\\expensesBackend.csproj|c:\\users\\usuario\\documents\\ejercicios capacitacion\\angular\\proyecto-angular\\expensesbackend\\expensesbackend\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F857EE87-A4E9-D971-A83A-CBE81619A40A}|expensesBackend\\expensesBackend.csproj|solutionrelative:expensesbackend\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BadRequestException.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\ejercicios capacitacion\\angular\\proyecto-angular\\expensesBackend\\expensesBackend\\Exceptions\\BadRequestException.cs",
+              "RelativeDocumentMoniker": "expensesBackend\\Exceptions\\BadRequestException.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\ejercicios capacitacion\\angular\\proyecto-angular\\expensesBackend\\expensesBackend\\Exceptions\\BadRequestException.cs",
+              "RelativeToolTip": "expensesBackend\\Exceptions\\BadRequestException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T00:43:18.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\ejercicios capacitacion\\angular\\proyecto-angular\\expensesBackend\\expensesBackend\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "expensesBackend\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\ejercicios capacitacion\\angular\\proyecto-angular\\expensesBackend\\expensesBackend\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "expensesBackend\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T00:31:34.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ExpenseService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\ejercicios capacitacion\\angular\\proyecto-angular\\expensesBackend\\expensesBackend\\Service\\ExpenseService.cs",
+              "RelativeDocumentMoniker": "expensesBackend\\Service\\ExpenseService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\ejercicios capacitacion\\angular\\proyecto-angular\\expensesBackend\\expensesBackend\\Service\\ExpenseService.cs",
+              "RelativeToolTip": "expensesBackend\\Service\\ExpenseService.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAgwFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T15:06:50.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExpenseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\ejercicios capacitacion\\angular\\proyecto-angular\\expensesBackend\\expensesBackend\\Repository\\ExpenseRepository.cs",
+              "RelativeDocumentMoniker": "expensesBackend\\Repository\\ExpenseRepository.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\ejercicios capacitacion\\angular\\proyecto-angular\\expensesBackend\\expensesBackend\\Repository\\ExpenseRepository.cs",
+              "RelativeToolTip": "expensesBackend\\Repository\\ExpenseRepository.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwC0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T15:06:42.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BaseExceptions.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\ejercicios capacitacion\\angular\\proyecto-angular\\expensesBackend\\expensesBackend\\Exceptions\\BaseExceptions.cs",
+              "RelativeDocumentMoniker": "expensesBackend\\Exceptions\\BaseExceptions.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\ejercicios capacitacion\\angular\\proyecto-angular\\expensesBackend\\expensesBackend\\Exceptions\\BaseExceptions.cs",
+              "RelativeToolTip": "expensesBackend\\Exceptions\\BaseExceptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T14:40:11.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExpenseController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\ejercicios capacitacion\\angular\\proyecto-angular\\expensesBackend\\expensesBackend\\Controllers\\ExpenseController.cs",
+              "RelativeDocumentMoniker": "expensesBackend\\Controllers\\ExpenseController.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\ejercicios capacitacion\\angular\\proyecto-angular\\expensesBackend\\expensesBackend\\Controllers\\ExpenseController.cs",
+              "RelativeToolTip": "expensesBackend\\Controllers\\ExpenseController.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAgwFsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T03:30:16.394Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

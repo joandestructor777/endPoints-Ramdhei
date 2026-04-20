@@ -1,0 +1,6 @@
+@expensesBackend_HostAddress = http://localhost:5162
+
+GET {{expensesBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
